@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build & output artifacts
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Environment files & local secrets (keep .env.example templates)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Keypairs, certificates & credential files
+*.pem
+*.key
+*.p12
+*.pfx
+*service-account*.json
+*credentials*.json
+firebase-applet-config.json
+.secrets/
+
+# Local runtime data & logs
+data/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Python & ML service artifacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+ml-service/artifacts/
+ml-service/models/
+*.joblib
+
+# OS & editor files
+.DS_Store
+Thumbs.db

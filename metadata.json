@@ -1,0 +1,8 @@
+{
+  "name": "PhishShield",
+  "description": "Intelligent Phishing Detection & E-Commerce Security Platform with Explainable ML, Brand Impersonation Analysis, Threat Intelligence, and Isolated E-Commerce Security Lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
